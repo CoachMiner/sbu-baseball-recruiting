@@ -352,6 +352,21 @@ video { display: block; width: 100%; height: auto; background: var(--purple-deep
 .content .gear li { margin: 0; background: rgb(168 162 162); display: grid; place-items: center; height: 150px; }
 .gear img { width: auto; height: auto; max-width: 74%; max-height: 104px; }
 
+/* Program rebuild record */
+.content .rebuild-title { margin: 1.6rem 0 0.5rem; }
+.rebuild { width: 100%; max-width: 62ch; border-collapse: collapse; margin: 0 0 1.4rem; font-variant-numeric: tabular-nums; }
+.rebuild th, .rebuild td { padding: 0.6rem 0.9rem 0.6rem 0; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap; vertical-align: middle; }
+.rebuild thead th { font: 600 0.9rem var(--body); color: var(--muted); padding-top: 0; }
+.rebuild tbody th { font: 700 1.35rem/1.05 var(--head); }
+.rebuild small { display: block; font: 500 0.8rem/1.3 var(--body); color: var(--muted); }
+.rebuild .rec { font: 700 1.35rem/1.05 var(--head); }
+.rebuild th:last-child, .rebuild td:last-child { text-align: right; padding-right: 0; }
+.rebuild .winbar { width: 100%; }
+.rebuild .winbar span { display: block; height: 16px; background: var(--purple); border-radius: 0 4px 4px 0; }
+.rebuild .before .winbar span { background: #8f8a99; }
+.rebuild .best .rec { font-size: 1.8rem; }
+.rebuild .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
 /* Contact cards and footer links */
 .people { gap: 1.5rem 2.5rem; }
 .content .people h2 { font-size: 2.1rem; margin-bottom: 0.2rem; }
